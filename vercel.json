@@ -1,0 +1,1 @@
+{"cleanUrls": true, "redirects": [{"source": "/photos", "destination": "/", "permanent": false}, {"source": "/preview", "destination": "/", "permanent": false}]}
